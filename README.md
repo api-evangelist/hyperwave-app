@@ -64,23 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-hyperwave.app is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Hyperwave provides a free online wavetable generator and visual node‑graph editor that lets users design, shape, and export wavetables for synths such as Serum, Vital, and hardware modules. The web‑based tool runs entirely in the browser, offering real‑time audio preview, node‑based routing, and export options in multiple formats, enabling sound designers and musicians to create complex waveforms without installing software.
 
-**Areas:** Company
+**Areas:** wavetable generator · audio editor · synth tools · sound design · software synth integration · hardware synth integration
 
 ## hyperwave.app on APIs.io
 
 Everything profiled for hyperwave.app is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/hyperwave-app/](https://apis.io/providers/hyperwave-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [hyperwave.app Agent API](https://apis.io/apis/hyperwave-app/hyperwave-app-agent-api/) — The Agent API from hyperwave.app, for agent.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [hyperwave.app Agentic Access](https://apis.io/agentic-access/hyperwave-app/hyperwave-app-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [__schema0](https://apis.io/schemas/hyperwave-app/hyperwave-app-schema0/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hyperwave App Context](https://apis.io/jsonld/hyperwave-app/hyperwave-app-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [hyperwave.app API Rules](https://apis.io/rules/hyperwave-app/hyperwave-app-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [hyperwave.app Domain Security](https://apis.io/security/hyperwave-app/hyperwave-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [hyperwave.app Plans Pricing](https://apis.io/plans/hyperwave-app/hyperwave-app-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://hyperwave.app/)
+- [Documentation](https://www.hyperwave.app/docs)
+- [API reference](https://www.hyperwave.app/llms.txt)
+- [Pricing](https://www.hyperwave.app/pricing)
+- [Changelog](https://www.hyperwave.app/changelog)
+- [Privacy policy](https://www.hyperwave.app/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/hyperwave-app/](https://apis.io/providers/hyperwave-app/).
+**Kin Score 44.4** — developing · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 55.0 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 25.6 |
+| Access clarity | 32.3 |
+
+**Agent readiness 34.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | quarter (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
+| Billing Self Service API | na |
+
+**Regulatory alignment 10.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hyperwave-app/](https://apis.io/providers/hyperwave-app/).
 
 ## How this profile is made
 
